@@ -31,7 +31,7 @@ steady rather than swinging for raw return:
 
 ## Layout
 
-- `main.py` / `main.ts` — sandbox entrypoint (offline, `env_secrets: false`):
+- `main.py` — sandbox entrypoint (offline, `env_secrets: false`):
   copies `PREDICTED.json` to `/output/PREDICTED.json`. Nothing else is scored.
 - `PREDICTED.json` — bind-by-receipt file for the fresh predicted.gg agent
   (far-below-touch resting bind order that never fills, per the kit).
